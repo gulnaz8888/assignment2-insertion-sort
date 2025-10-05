@@ -1,5 +1,7 @@
 Assignment 2 — Insertion Sort (with Binary Search Optimization)
 
+Report of Analysis Marlen's algorithm: https://github.com/gulnaz8888/assignment2-insertion-sort/blob/main/Analysis-report.pdf
+
 Overview
 This project implements an optimized version of the Insertion Sort algorithm in Java.
 The optimization uses binary search to find the correct insertion position, reducing the number of comparisons and improving performance on nearly-sorted data.
@@ -55,12 +57,14 @@ To run tests:
 mvn test
 
 Project Structure
+```text
 assignment2-insertion-sort/
 ├── pom.xml
-├── README.md
+├── README.md 
 ├── src/
 │   ├── main/java/algorithms/InsertionSort.java
 │   ├── main/java/metrics/PerformanceTracker.java
 │   ├── main/java/cli/BenchmarkRunner.java
 │   └── test/java/algorithms/InsertionSortTest.java
 └── docs/analysis-report.pdf
+
